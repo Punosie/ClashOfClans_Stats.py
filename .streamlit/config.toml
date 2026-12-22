@@ -1,4 +1,15 @@
+[client]
+toolbarMode = "minimal"
+
 [theme]
 base = "dark"
-primaryColor = "yellow"
-font = "monospace"
+primaryColor = "#ffc83d"
+backgroundColor = "#130e2b"
+secondaryBackgroundColor = "#251c4d"
+textColor = "#f5f0ff"
+linkColor = "#ffd76b"
+borderColor = "#43357c"
+baseRadius = "0.7rem"
+font = "Rubik:https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Lilita One:https://fonts.googleapis.com/css2?family=Lilita+One&display=swap, sans-serif"
+headingFontWeights = [400, 400, 400, 400, 400, 400]

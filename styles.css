@@ -1,0 +1,170 @@
+:root {
+  color-scheme: dark;
+  --night: #130e2b;
+  --hut: #1f1745;
+  --edge: #43357c;
+  --gold: #ffc83d;
+  --elixir: #c45cff;
+  --text: #f5f0ff;
+  --muted: #b9add9;
+}
+
+.stApp {
+  background:
+    radial-gradient(900px 480px at 78% -8%, rgb(196 92 255 / 0.2), transparent 70%),
+    linear-gradient(180deg, #171038, var(--night) 45%) fixed;
+}
+[data-testid="stHeader"] { background: rgb(19 14 43 / 0.85); backdrop-filter: blur(10px); }
+[data-testid="stMainBlockContainer"] { max-width: 1160px; padding-top: 5rem; padding-bottom: 2rem; }
+h1, h2, h3 { text-wrap: balance; }
+
+/* Game-style buttons: a solid lower lip that presses down. */
+.stButton button { box-shadow: 0 3px 0 rgb(0 0 0 / 0.45); transition: transform 0.08s, box-shadow 0.08s; }
+.stButton button:active { transform: translateY(3px); box-shadow: 0 0 0 rgb(0 0 0 / 0.45); }
+[data-testid="stBaseButton-primary"] { color: #2b1c00; font-weight: 600; box-shadow: 0 3px 0 #a87500; }
+
+/* Hero: a camp at night. The skyline and fire are drawn, embers drift up from the fire. */
+.st-key-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.6rem, 5vw, 3.6rem) clamp(1.2rem, 4vw, 3.2rem) clamp(7rem, 13vw, 9.5rem);
+  margin-bottom: 1.6rem;
+  border-radius: 1.4rem;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1100 260'%3E%3Cpath fill='%23281b5c' d='M0 260V170l70-48 60 40 90-86 100 92 80-50 90 62 120-96 110 90 90-58 100 70 90-64 100 60v78z'/%3E%3Cpath fill='%23190f3d' d='M0 260v-52h60v-34l14-16 14 16v34h120v-20l46-40 46 40v20h70v-58h-8v-20h16v10h12v-10h16v10h12v-10h16v20h-8v58h180l54-66 54 66h70v-44h-6v-16h12v8h12v-8h14v8h12v-8h12v16h-6v44h90v-26l40-32 40 32v26h104v52z'/%3E%3C/svg%3E") bottom / max(100%, 900px) auto no-repeat,
+    radial-gradient(260px 190px at 78% 92%, rgb(255 150 50 / 0.55), transparent 70%),
+    linear-gradient(180deg, #2a1a66, #4a2486 75%, #7a3a7e);
+}
+.st-key-hero::before,
+.st-key-hero::after {
+  content: "";
+  position: absolute;
+  left: 78%;
+  bottom: 1.2rem;
+  pointer-events: none;
+}
+.st-key-hero::before {
+  width: 34px;
+  height: 48px;
+  margin-left: -17px;
+  background: radial-gradient(circle at 50% 75%, #fff3b0 0 18%, var(--gold) 38%, #ff7a2f 68%);
+  border-radius: 50% 50% 46% 46% / 70% 70% 32% 32%;
+  clip-path: polygon(50% 0, 72% 34%, 86% 24%, 100% 72%, 82% 100%, 18% 100%, 0 70%, 16% 34%, 32% 46%);
+  filter: drop-shadow(0 0 22px #ff9a3d);
+  transform-origin: 50% 100%;
+  animation: flicker 1.4s ease-in-out infinite alternate;
+}
+.st-key-hero::after {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 14px 20px 0 #ff9a3d, -16px 34px 0 #ffd976, 26px 48px 0 #ff7a2f, -28px 8px 0 #ff9a3d, 6px 60px 0 #ffd976;
+  animation: embers 4.5s linear infinite;
+}
+@keyframes flicker {
+  from { transform: scale(1, 0.92) skewX(-2deg); }
+  to { transform: scale(0.94, 1.08) skewX(3deg); }
+}
+@keyframes embers {
+  from { transform: translateY(-10px); opacity: 0; }
+  20% { opacity: 1; }
+  to { transform: translate(18px, -190px); opacity: 0; }
+}
+.st-key-hero h1 { font: 400 clamp(2.5rem, 6.5vw, 4.6rem) / 1 "Lilita One", sans-serif; margin: 0 0 1rem; padding: 0; text-shadow: 0 4px 0 rgb(18 8 48 / 0.7); }
+.st-key-hero .stHtml p { margin: 0 0 0.6rem; font-size: 1.12rem; color: #e9defc; }
+.st-key-hero [data-testid="stTextInput"] { max-width: 520px; }
+.st-key-hero > * { position: relative; z-index: 1; }
+
+/* Shield showing a Town Hall level */
+.shield {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 3.1rem;
+  padding-bottom: 0.25rem;
+  background: linear-gradient(160deg, #ffe08a, var(--gold) 45%, #c98608);
+  clip-path: path("M0 5 Q21.6 -4 43.2 5 L43.2 27 Q42 41 21.6 49.6 Q1.2 41 0 27 Z");
+  font: 400 1.25rem "Lilita One", sans-serif;
+  color: #3a2500;
+}
+
+/* Rows: the button covers the row, so the whole row is one target. */
+[class*="st-key-row-"] { position: relative; }
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: 4.4rem;
+  padding: 0.6rem 1rem;
+  background: var(--hut);
+  border-radius: 0.8rem;
+  transition: background 0.15s;
+}
+.row .who { min-width: 0; flex: 1; }
+.row .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .note { color: var(--muted); font-size: 0.88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .value { font: 400 1.2rem "Lilita One", sans-serif; color: var(--gold); }
+.row .rank { width: 1.7rem; text-align: center; font: 400 1.15rem "Lilita One", sans-serif; color: var(--muted); }
+[class*="st-key-row-"]:hover .row { background: #32266a; }
+[class*="st-key-row-"]:has(button:focus-visible) .row { outline: 3px solid var(--gold); outline-offset: 2px; }
+[class*="st-key-open-"] { position: absolute !important; inset: 0; width: 100% !important; height: 100%; z-index: 2; }
+[class*="st-key-open-"] * { width: 100%; height: 100%; }
+[class*="st-key-open-"] button { opacity: 0; cursor: pointer; }
+.badge { flex: none; width: 2.9rem; height: 2.9rem; object-fit: contain; }
+.badge.big { width: 7rem; height: 7rem; }
+.no-badge { border-radius: 50%; background: var(--edge); }
+
+/* The podium stands out from the rest of the board. */
+.st-key-board > :nth-child(1) .row { background: linear-gradient(90deg, #6d4a08, var(--hut) 70%); min-height: 5.6rem; }
+.st-key-board > :nth-child(2) .row { background: linear-gradient(90deg, #505a78, var(--hut) 60%); }
+.st-key-board > :nth-child(3) .row { background: linear-gradient(90deg, #6b3a24, var(--hut) 60%); }
+.st-key-board > :nth-child(-n + 3) .rank { color: #fff; font-size: 1.5rem; }
+
+/* Profiles */
+.profile { display: flex; align-items: center; gap: 1.6rem; padding: 1rem 0; }
+.profile h1 { font: 400 clamp(2rem, 5vw, 3.4rem) / 1.05 "Lilita One", sans-serif; margin: 0; padding: 0; overflow-wrap: anywhere; }
+.profile p { margin: 0.35rem 0 0; font-size: 1.08rem; }
+.profile .tag { color: var(--muted); font-size: 0.95rem; user-select: all; }
+.profile .shield { zoom: 2.3; }
+.motto { max-width: 65ch; color: var(--muted); }
+.stHtml .stats { display: flex; flex-wrap: wrap; gap: 1.1rem 2.8rem; margin: 0.4rem 0 1rem !important; padding: 0; }
+.stats div { display: flex; flex-direction: column; }
+.stats dd { margin: 0 !important; font: 400 2rem / 1.1 "Lilita One", sans-serif; font-variant-numeric: tabular-nums; }
+.stats dt { color: var(--muted); font-weight: 400; font-size: 0.95rem; }
+
+.stHtml .wars, .stHtml .stays { list-style: none; margin: 0 !important; padding: 0 !important; display: grid; gap: 0.7rem; }
+.wars li, .stays li { margin: 0 !important; padding: 0 !important; }
+.wars li.war { padding: 0.9rem 1.1rem !important; background: var(--hut); border-radius: 0.8rem; }
+.war-top { display: flex; justify-content: space-between; }
+.war-top time { color: var(--muted); font-size: 0.9rem; }
+.won .war-top b { color: #63d9a5; }
+.lost .war-top b { color: #ff8f86; }
+.live .war-top b { color: var(--gold); }
+.versus { margin: 0.35rem 0; overflow-wrap: anywhere; }
+.versus strong { margin: 0 0.4rem; color: #fff; white-space: nowrap; }
+.hits { color: var(--muted); font-size: 0.92rem; }
+.hits span:first-child { margin-right: 0.4rem; }
+.stars { margin-right: 0.8rem; letter-spacing: 0.08em; color: var(--gold); font-size: 1.1rem; }
+.stars i { color: #56468f; font-style: normal; }
+.stays div:first-child { display: flex; justify-content: space-between; gap: 1rem; }
+.stays span { overflow-wrap: anywhere; }
+.stays b { white-space: nowrap; font-weight: 500; color: var(--muted); }
+.track { height: 10px; margin-top: 0.35rem; background: #2b2159; border-radius: 5px; }
+.track div { height: 100%; background: var(--elixir); border-radius: 0 4px 4px 0; }
+
+.st-key-empty { padding: 3rem 1rem; }
+.st-key-empty * { text-align: center; }
+.footer { margin-top: 4rem; color: var(--muted); font-size: 0.88rem; max-width: 80ch; }
+.footer a { color: inherit; text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .profile { gap: 1rem; }
+  .profile .shield { zoom: 1.6; }
+  .badge.big { width: 4.6rem; height: 4.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .st-key-hero::after { display: none; }
+}

@@ -1,0 +1,409 @@
+{
+ "profile": {
+  "name": "Sample Chief",
+  "tag": "#SAMPLE",
+  "townHallLevel": 16,
+  "leagueTier": {
+   "name": "Titan League 25"
+  },
+  "clan": {
+   "name": "Sample Clan"
+  }
+ },
+ "activity": {
+  "gold": "115499739",
+  "elixir": "111364994",
+  "darkElixir": "973092",
+  "donated": "3060",
+  "farmingAttacks": 164,
+  "rankedAttacks": 0,
+  "legendAttacks": 0,
+  "days": [
+   {
+    "from": "2026-11-23T00:00:00.000Z",
+    "gold": "2316352",
+    "elixir": "2828004",
+    "darkElixir": "17580",
+    "donated": "0",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-24T00:00:00.000Z",
+    "gold": "4944159",
+    "elixir": "6225534",
+    "darkElixir": "78966",
+    "donated": "0",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-25T00:00:00.000Z",
+    "gold": "5513067",
+    "elixir": "4676922",
+    "darkElixir": "42336",
+    "donated": "260",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-26T00:00:00.000Z",
+    "gold": "3219744",
+    "elixir": "3757056",
+    "darkElixir": "28458",
+    "donated": "260",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-27T00:00:00.000Z",
+    "gold": "0",
+    "elixir": "0",
+    "darkElixir": "0",
+    "donated": "0",
+    "farmingAttacks": 0,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-28T00:00:00.000Z",
+    "gold": "7262928",
+    "elixir": "6371766",
+    "darkElixir": "39654",
+    "donated": "40",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-29T00:00:00.000Z",
+    "gold": "0",
+    "elixir": "0",
+    "darkElixir": "0",
+    "donated": "260",
+    "farmingAttacks": 0,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-11-30T00:00:00.000Z",
+    "gold": "1566950",
+    "elixir": "1123514",
+    "darkElixir": "17352",
+    "donated": "120",
+    "farmingAttacks": 2,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-01T00:00:00.000Z",
+    "gold": "7718085",
+    "elixir": "5352768",
+    "darkElixir": "43596",
+    "donated": "40",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-02T00:00:00.000Z",
+    "gold": "2204324",
+    "elixir": "3148700",
+    "darkElixir": "18056",
+    "donated": "0",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-03T00:00:00.000Z",
+    "gold": "5471829",
+    "elixir": "6842376",
+    "darkElixir": "75195",
+    "donated": "260",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-04T00:00:00.000Z",
+    "gold": "2976436",
+    "elixir": "3228012",
+    "darkElixir": "30848",
+    "donated": "120",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-05T00:00:00.000Z",
+    "gold": "2520988",
+    "elixir": "2376996",
+    "darkElixir": "23996",
+    "donated": "0",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-06T00:00:00.000Z",
+    "gold": "5916753",
+    "elixir": "6978186",
+    "darkElixir": "72495",
+    "donated": "120",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-07T00:00:00.000Z",
+    "gold": "3905772",
+    "elixir": "4915614",
+    "darkElixir": "27594",
+    "donated": "0",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-08T00:00:00.000Z",
+    "gold": "6472944",
+    "elixir": "5278383",
+    "darkElixir": "61218",
+    "donated": "40",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-09T00:00:00.000Z",
+    "gold": "4326546",
+    "elixir": "3123330",
+    "darkElixir": "27810",
+    "donated": "120",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-10T00:00:00.000Z",
+    "gold": "3458140",
+    "elixir": "2734376",
+    "darkElixir": "35476",
+    "donated": "260",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-11T00:00:00.000Z",
+    "gold": "6652638",
+    "elixir": "4824459",
+    "darkElixir": "42894",
+    "donated": "120",
+    "farmingAttacks": 9,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-12T00:00:00.000Z",
+    "gold": "5192700",
+    "elixir": "5089242",
+    "darkElixir": "27192",
+    "donated": "0",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-13T00:00:00.000Z",
+    "gold": "3357124",
+    "elixir": "3212040",
+    "darkElixir": "30600",
+    "donated": "120",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-14T00:00:00.000Z",
+    "gold": "5103396",
+    "elixir": "4091580",
+    "darkElixir": "25104",
+    "donated": "260",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-15T00:00:00.000Z",
+    "gold": "2352420",
+    "elixir": "3281188",
+    "darkElixir": "19836",
+    "donated": "260",
+    "farmingAttacks": 4,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-16T00:00:00.000Z",
+    "gold": "0",
+    "elixir": "0",
+    "darkElixir": "0",
+    "donated": "40",
+    "farmingAttacks": 0,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-17T00:00:00.000Z",
+    "gold": "4229820",
+    "elixir": "4561872",
+    "darkElixir": "27960",
+    "donated": "40",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-18T00:00:00.000Z",
+    "gold": "4263462",
+    "elixir": "4728384",
+    "darkElixir": "37656",
+    "donated": "40",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-19T00:00:00.000Z",
+    "gold": "4730838",
+    "elixir": "3875832",
+    "darkElixir": "44412",
+    "donated": "120",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-20T00:00:00.000Z",
+    "gold": "3725880",
+    "elixir": "3474756",
+    "darkElixir": "28074",
+    "donated": "40",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-21T00:00:00.000Z",
+    "gold": "1243224",
+    "elixir": "1690504",
+    "darkElixir": "11822",
+    "donated": "0",
+    "farmingAttacks": 2,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   },
+   {
+    "from": "2026-12-22T00:00:00.000Z",
+    "gold": "4853220",
+    "elixir": "3573600",
+    "darkElixir": "36912",
+    "donated": "120",
+    "farmingAttacks": 6,
+    "rankedAttacks": 0,
+    "legendAttacks": 0
+   }
+  ]
+ },
+ "wars": [
+  {
+   "endTime": "20261218T180000.000Z",
+   "clan": {
+    "name": "Sample Clan",
+    "stars": 44,
+    "destructionPercentage": 94.4
+   },
+   "opponent": {
+    "name": "Example Raiders",
+    "stars": 41,
+    "destructionPercentage": 92.1
+   },
+   "attacks": [
+    {
+     "stars": 3
+    },
+    {
+     "stars": 3
+    }
+   ]
+  },
+  {
+   "endTime": "20261214T180000.000Z",
+   "clan": {
+    "name": "Sample Clan",
+    "stars": 39,
+    "destructionPercentage": 93.9
+   },
+   "opponent": {
+    "name": "Placeholder Pack",
+    "stars": 42,
+    "destructionPercentage": 92.2
+   },
+   "attacks": [
+    {
+     "stars": 2
+    },
+    {
+     "stars": 3
+    }
+   ]
+  },
+  {
+   "endTime": "20261210T180000.000Z",
+   "clan": {
+    "name": "Sample Clan",
+    "stars": 45,
+    "destructionPercentage": 94.5
+   },
+   "opponent": {
+    "name": "Test Village",
+    "stars": 30,
+    "destructionPercentage": 91.0
+   },
+   "attacks": [
+    {
+     "stars": 3
+    },
+    {
+     "stars": 2
+    }
+   ]
+  }
+ ],
+ "clans": [
+  {
+   "clan": {
+    "name": "Sample Clan"
+   },
+   "minutes": 820000
+  },
+  {
+   "clan": {
+    "name": "Example Raiders"
+   },
+   "minutes": 210000
+  },
+  {
+   "clan": {
+    "name": "Test Village"
+   },
+   "minutes": 64000
+  }
+ ]
+}
